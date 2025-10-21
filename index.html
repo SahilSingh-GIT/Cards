@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -7,89 +7,126 @@
     <style>
         body{
             background: linear-gradient(to right, rgb(129, 2, 2), black);
+
         }
+
         .main{
             margin: 0;
             padding: 10px;
+
         }
         .grid{
             display: grid;
             column-gap: 50px;
             height: 100vh;
+            
+
+
+
+
+
         }
+
         .boxf{
             border: 1px solid white;
             border-radius: 8px;
         }
-        .box{
+        .box
+        {
             border-radius: 8px;
         }
+
         .carousel {
-            position: relative;
-            width: 100%;
-            height: 100%;
-            overflow: hidden;
-        }
-        .carousel .slides {
-            display: flex;
-            width: 600%;
-            height: 100%;
-            transition: transform 0.5s ease-in-out;
-        }
-        .carousel img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-        .carousel button {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            background: rgba(0,0,0,0.5);
-            color: white;
-            border: none;
-            padding: 10px;
-            cursor: pointer;
-            font-size: 20px;
-            border-radius: 50%;
-        }
-        .carousel .prev {
-            left: 10px;
-        }
-        .carousel .next {
-            right: 10px;
-        }
-        figure {
-            text-align: center;
-            font-size: larger;
-        }
-        a {
-            color: white;
-        }
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.carousel .slides {
+  display: flex;
+  width: 600%; /* 6 slides = 6 × 100% */
+  height: 100%;
+  transition: transform 0.5s ease-in-out;
+}
+
+.carousel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Buttons */
+.carousel button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 20px;
+  border-radius: 50%;
+}
+
+.carousel .prev {
+  left: 10px;
+}
+
+.carousel .next {
+  right: 10px;
+}
+
+figure
+{
+    text-align: center;
+    
+    font-size: larger;
+}
+
+a 
+{
+    color: white;
+}
+
+@media  (min-width: 601px) and (max-width: 1024px){
+    body{
+        background: linear-gradient(to right, black, white);
+    }
+}
+
     </style>
 </head>
 <body>
     <div class="main">
         <div class="grid" style="grid-template-areas:'slide slide slide' 'c1 c2 c3' 'foot foot foot';">
             <div class="box" style="grid-area: slide; height: 250px;">
-                <div class="carousel">
-                    <div class="slides">
-                        <img src="1.jpg" alt="Slide 1">
-                        <img src="2.jpg" alt="Slide 2">
-                        <img src="3.jpg" alt="Slide 3">
-                        <img src="4.jpg" alt="Slide 4">
-                        <img src="5.jpg" alt="Slide 5">
-                        <img src="6.jpg" alt="Slide 6">
-                    </div>
-                    <button class="prev">&#10094;</button>
-                    <button class="next">&#10095;</button>
-                </div>
+                <div class="box" style="grid-area: slide; height: 250px;">
+  <div class="carousel">
+    <div class="slides">
+      <img src="1.jpg" alt="Slide 1">
+      <img src="2.jpg" alt="Slide 2">
+      <img src="3.jpg" alt="Slide 3">
+      <img src="4.jpg" alt="Slide 4">
+      <img src="5.jpg" alt="Slide 5">
+      <img src="6.jpg" alt="Slide 6">
+    </div>
+    <!-- Navigation buttons -->
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+  </div>
+</div>
+
+                
             </div>
+           
             <div class="box" style="grid-area: c1; height: 400px;">
                 <figure>
                     <img src="cards.png" alt="ala" height="350px" width="400px">
                     <a href="https://youtu.be/0M1SJwZ9dZo?feature=shared" >Watch Here</a>
                 </figure>
+
             </div>
             <div class="box" style="grid-area: c2;height: 400px;"> 
                  <figure>
@@ -107,4 +144,3 @@
         </div>
     </div>
 </body>
-</html>
