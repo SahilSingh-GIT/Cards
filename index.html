@@ -17,6 +17,13 @@
             column-gap: 50px;
             height: 100vh;
         }
+        .boxf{
+            border: 1px solid white;
+            border-radius: 8px;
+        }
+        .box{
+            border-radius: 8px;
+        }
         .carousel {
             position: relative;
             width: 100%;
@@ -52,6 +59,13 @@
         .carousel .next {
             right: 10px;
         }
+        figure {
+            text-align: center;
+            font-size: larger;
+        }
+        a {
+            color: white;
+        }
     </style>
 </head>
 <body>
@@ -71,6 +85,25 @@
                     <button class="next">&#10095;</button>
                 </div>
             </div>
+            <div class="box" style="grid-area: c1; height: 400px;">
+                <figure>
+                    <img src="cards.png" alt="ala" height="350px" width="400px">
+                    <a href="https://youtu.be/0M1SJwZ9dZo?feature=shared" >Watch Here</a>
+                </figure>
+            </div>
+            <div class="box" style="grid-area: c2;height: 400px;"> 
+                 <figure>
+                    <img src="cards.png" alt="ala" height="350px" width="400px">
+                    <a href="https://youtu.be/0M1SJwZ9dZo?feature=shared" >Watch Here</a>
+                </figure>
+            </div>
+            <div class="box" style="grid-area: c3;height: 400px;">
+                 <figure>
+                    <img src="cards.png" alt="ala" height="350px" width="400px">
+                    <a href="https://youtu.be/0M1SJwZ9dZo?feature=shared" style="color: white;" >Watch Here</a>
+                </figure>
+            </div>
+            <div class="boxf" style="grid-area: foot; height: 100px; font-size: larger; color: white; text-align: center;"> &COPY; Youtube India </div>
         </div>
     </div>
 </body>
